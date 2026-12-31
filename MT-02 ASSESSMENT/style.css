@@ -1,0 +1,178 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Verdana, Arial, sans-serif;
+  background: #f4f5f7;
+  color: #222;
+  padding: 20px;
+}
+
+.page {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 24px 32px 32px;
+}
+
+.header {
+  background: #123a6b;
+  color: #fff;
+  border: 2px solid #3b6bb0;
+  border-radius: 12px;
+  padding: 16px 24px;
+}
+
+.header h1 {
+  font-size: 28px;
+}
+
+.header span {
+  font-weight: normal;
+  margin: 0 8px;
+}
+
+.header p {
+  font-size: 13px;
+  margin-top: 6px;
+  color: #d6e2f3;
+}
+
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  background: #174a86;
+  padding: 12px 24px;
+  margin-top: 8px;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+.product {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  border: 1px solid #cfd6e0;
+  border-radius: 8px;
+  margin-top: 28px;
+  padding: 32px;
+}
+
+.laptop {
+  flex: 1;
+  max-width: 420px;
+}
+
+.screen {
+  width: 82%;
+  aspect-ratio: 16 / 9;
+  margin: 0 auto;
+  background: #2b6fbf;
+  border: 8px solid #17212f;
+  border-radius: 8px 8px 0 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.circle {
+  height: 74%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #5aaee0;
+}
+
+.base {
+  height: 34px;
+  background: #aab3be;
+  clip-path: polygon(9% 0, 91% 0, 100% 100%, 0 100%);
+}
+
+.details {
+  flex: 1;
+}
+
+.details h2 {
+  font-size: 24px;
+}
+
+.tagline {
+  margin: 8px 0 22px;
+  font-size: 15px;
+  color: #444;
+}
+
+.details h3 {
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+.details ul {
+  padding-left: 18px;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.buy-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.price {
+  color: #b3202a;
+  font-size: 24px;
+  font-weight: bold;
+  margin-right: auto;
+}
+
+.btn {
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: bold;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+.buy {
+  background: #1d72c9;
+}
+
+.cart {
+  background: #c98316;
+}
+
+.btn:hover {
+  filter: brightness(1.1);
+}
+
+@media (max-width: 720px) {
+  .product {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .laptop,
+  .details {
+    flex: none;
+    width: 100%;
+  }
+}
